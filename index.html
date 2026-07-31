@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend's Day ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    color:#ff0000;
+    text-align:center;
+}
+
+section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+h1,h2{
+    margin-bottom:20px;
+}
+
+p{
+    max-width:700px;
+    font-size:20px;
+    line-height:1.7;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:#fff;
+    color:#ff4d6d;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.hidden{
+    display:none;
+}
+
+.reason{
+    background:rgba(255,255,255,.2);
+    padding:15px;
+    margin:10px;
+    border-radius:15px;
+    width:300px;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.gallery img{
+    width:250px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+video{
+    width:90%;
+    max-width:700px;
+    border-radius:20px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<section id="page1">
+<h1>🔒 FOR MY LOVE</h1>
+<p>
+This is for bestever person i met in my life...
+<br><br>
+Let's Baccha, We together begin this Day with a cute Smile on our Face. ❤️
+</p>
+<button onclick="showPage('page2')">Dabaiye Na ❤️</button>
+</section>
+
+<section id="page2" class="hidden">
+<h1>Happy Girlfriend's Day ❤️</h1>
+<p>
+I know we are far from each other but only in distance betaa..
+But by hearts we are on the same page.
+</p>
+<button onclick="showPage('page3')">Or Bhi Hai... Aage</button>
+</section>
+
+<section id="page3" class="hidden">
+<h2> I Love You Alot Betaa.. ❤️</h2>
+
+<div class="reason">😊 Your beautiful smile...aaye haaye</div>
+<div class="reason">❤️ Pyaara Sa Dil..</div>
+<div class="reason">😂 Apka mere liye hasna... </div>
+<div class="reason">🌸 Gulaab sa chehra apka </div>
+<div class="reason">✨ Apka mujhpr bharosa.. </div>
+<div class="reason">🌈 Aapse mera har din..</div>
+<div class="reason">💖 Apke gaal pr bo Mole! </div>
+<div class="reason">🌙 Aap meri parchhaii..</div>
+<div class="reason">🥰 Or.. Jitna Likhunga, Utna kam </div>
+<div class="reason">❤️ Because you're YOU</div>
+<div class="reason">❤️ And I LOVE YOU INNAAA SARRAAAAA...</div>
+
+<button onclick="showPage('page4')">Hamare Kuchh Acche Pal.. 📸</button>
+</section>
+
+<section id="page4" class="hidden">
+<h2>YOU MAKE ME SMILE 📸</h2>
+
+<div class="gallery">
+<img src="photo1.jpg" alt="Photo 1">
+<img src="photo2.jpg" alt="Photo 2">
+<img src="photo3.jpg" alt="Photo 3">
+<img src="photo4.jpg" alt="Photo 4">
+<img src="photo5.jpg" alt="Photo 5">
+<img src="photo6.jpg" alt="Photo 6">
+</div>
+
+<button onclick="showPage('page5')">Next ❤️</button>
+</section>
+
+<section id="page5" class="hidden">
+<h1>A Message For You ❤️</h1>
+
+<p>
+My Love,<br><br>
+
+Thank you for making my life beautiful.<br>
+No matter how many miles separate us,<br>
+my heart always belongs to you.<br><br>
+
+Happy Girlfriend's Day ❤️<br>
+I Love You Forever.
+</p>
+
+<button onclick="showPage('page6')">Bacchaa.. click here 🎁</button>
+</section>
+
+<section id="page6" class="hidden">
+
+<h1>Forever & Always ❤️</h1>
+
+<video controls>
+<source src="video.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+<p style="margin-top:30px;">
+Thank you for choosing me.
+I'll choose you today,
+tomorrow,
+and every day.
+❤️
+</p>
+
+</section>
+
+<script>
+function showPage(id){
+    document.querySelectorAll("section").forEach(section=>{
+        section.classList.add("hidden");
+    });
+
+    document.getElementById(id).classList.remove("hidden");
+    window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
